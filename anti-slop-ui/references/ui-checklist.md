@@ -78,6 +78,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 
 - [ ] Plan was checked against what a similar brief would get by default, and matching parts were revised (noted in What changed)
 - [ ] With a sibling product's name and logo swapped in, the page no longer fits unchanged
+- [ ] After a change to DESIGN.md, lint rules, or the skill, several briefs (or one open prompt rerun many times) were compared side by side, and no layout, font, or palette repeats across them, including a face that replaced a banned one. A near-zero tell scan does not prove this: a plain template (centered hero, one sans, one blue button, three placeholder cards) scores near zero and is still one template
 
 ## Render pass
 
