@@ -29,7 +29,9 @@ Phrase frames a 2026 Graphite study measured far above human rates. Treat each a
 - **"Why X matters" / "this matters"** (Opus 5.5): show the consequence instead (pattern #10).
 - **"X is more than a Y, it's a Z"** (Opus 5.5): say what X is (pattern #7 sibling).
 - **"The X is not simply Y" / "does not establish"** (Astra): state the claim and its limit directly.
-- **"rather than relying on"** (Astra): name the method used; drop the foil.
+- **"rather than relying on"** (Astra): name the method used; drop the foil. Same move in *rather than merely / simply* (Opus 5, 160× / 43×).
+- **Tradeoff-free promise: "without sacrificing / compromising / losing / requiring" + an abstract quality** (*ship faster without sacrificing quality*; Astra *without requiring* 70×, *without losing* 22×; Gemini 3.1 *without sacrificing* 7.8×; Opus 5 *without losing* 6.1×): name the avoided cost and how it was avoided, or cut the clause. Keep it when the object is concrete (*without losing data*, *without downtime*) or the next words give the mechanism.
+- **"less like a _ and more like"** (Opus 5, about 105×: 125 times in 10,000 model articles, once in 10,000 human ones): say what changed. Keep it in quoted speech, or when the concrete difference follows at once.
 - **"looking ahead, the…"** (Opus 5.5, 40×): cut the opener; give the plan or date.
 - **"adds another layer"** (Opus 5.5, 27×): cut; state the new fact.
 - **"what comes next"** (Opus 5.5, 24×): cut the opener; give the next step or date.
