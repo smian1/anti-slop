@@ -16,6 +16,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Type scale has real steps (≥1.25× between roles), and no whole sentence is set at display size
 - [ ] Copy meant to be read (paragraphs, lists, card descriptions) is at the body size, at least 16px on phones; no text under 13px on a marketing first screen
 - [ ] No heading wraps to one lone last word: `text-wrap: balance` on headings, `pretty` on body, hand breaks only between phrases
+- [ ] Letter-spacing (tracked labels, tightened display) is reset to 0 on Arabic and other connected scripts and left alone on CJK; tracking breaks the joins between Arabic letters
 - [ ] No gradient-clipped headlines; no single-word italic/color-dip costume unless brand specifies
 
 ## Layout & components
@@ -72,6 +73,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] No trailing period on buttons, tabs, menu items, or short labels (keep periods in help/error sentences)
 - [ ] Placeholders are short or an example value — not "Search anything...", "Type here...", or a restatement of the label
 - [ ] Hover, focus-visible, disabled, loading, empty, error exist where interaction exists
+- [ ] Changing state moves nothing around it: a loading button keeps its label and width, a new row or message has reserved space or pushes content on purpose, an open popover keeps its size and anchor
 - [ ] Empty/error copy names cause + next action
 - [ ] Product screens: the slow load and the permission-denied state (can't view vs can't edit, with the reason) were opened, not only the demo path
 
