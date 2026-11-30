@@ -8,7 +8,7 @@ This skill is a filter. Beauty comes from project direction — usually a `DESIG
 |-------|---------|
 | **Brand / product one-liner** | Who it is for; what must never look generic |
 | **Color** | 4–6 named hex (bg, surface, text, muted, accent, status) |
-| **Type** | Family(+ies) and roles (display, body, mono) — with license/source |
+| **Type** | Family(+ies) and roles (display, body, mono) — with license/source; the smallest size allowed |
 | **Radius + spacing** | Small scale (e.g. 4/8/12/16…); which controls get which radius |
 | **Elevation** | When shadow/border is allowed |
 | **Motion** | Static / hover-only / one entrance — and reduced-motion policy |
@@ -27,6 +27,7 @@ An agent reads every line and guesses at adjectives. "Keep spacing generous", "m
 - Read repeated overrides as gaps in the system. When the same classes keep landing on one component (one team found `<Panel padding="none" className="px-3 py-2">` written 41 times because the padding scale had no dense step), propose the missing variant or token to the owner, then move the overrides onto it. Don't write the override a 42nd time.
 - On an existing codebase, record what the linter already finds as a baseline and hold only the lines you add to zero. In the same report the first run found 1,035 problems in a codebase that already had a design system; with a baseline, overrides fell from 377 to 175 over 19 days while UI files grew from 1,328 to 1,589. A check that starts at a thousand findings gets switched off.
 - Test the system, not one page. Give the agent a deliberately open prompt and ask for 20 to 30 variations of one component (or run several unrelated briefs), then lay them side by side. A bad pattern that keeps coming back is a gap in the rules: tighten the lint rule, the instruction, or the variant, then rerun the same prompt and compare. Expect a ban to move the default, not remove it: in one 480-page ablation, a guide that moved pages off Inter put Merriweather on 37 of 96 and left headings less varied than no guide at all. Check the replacement across the set too.
+- One rule source per question. Two design skills, or a skill plus a DESIGN.md / `CLAUDE.md` / rules file, that give different fonts, radius, palette, or spacing do not average out: the agent follows one of them per run (Claude Code's memory docs say contradicting instructions get picked between arbitrarily, and user-level and project rules don't override each other). Load one design skill at a time. Let the project's DESIGN.md own the values and use this filter for tells only; before building, delete or reconcile any line that disagrees across the loaded files.
 - Keep DESIGN.md values identical to the token file, or generate one from the other. When the two disagree the agent copies the code: in one measured build the guide said 16px card corners, the code said 24, and the agent shipped 24.
 
 ## Keep corrections

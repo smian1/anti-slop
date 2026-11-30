@@ -64,6 +64,7 @@ Strong color systems, illustration, photography, bold type, and rich but authore
 | Chart with tooltip or legend | The tooltip or legend sits on top of visible labels or values; a sparkline with its number printed beside it |
 | Item off the shared line (#72) | A one-column indent that shows nesting (the child's icon where the parent's label starts); section headers kept on one line across panels even when the rows below differ; an optical offset that makes a glyph look centered (play triangle, round icon in a square box) |
 | Status badge | Value genuinely varies across items or time (online/offline in a member list, sync state) and has a real source |
+| Small text (#75) | Dense data tables, IDE or pro-tool chrome, timestamps, and legal footers where the system documents a compact size (13–14px tables are common) and nobody has to read a paragraph at it |
 | "Built with" / stack mention | Developer docs, open-source README site, or a colophon the owner asked for, where the tooling is the content |
 
 ## Marketing variance

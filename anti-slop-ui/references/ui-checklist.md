@@ -14,6 +14,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Result still looks intentional and finished—not a grayscale wireframe or drained of all accent; beauty comes from tokens/brand, not from removing craft
 - [ ] Fonts from DESIGN.md / project — not unearned Inter/Roboto/Open Sans/Space Grotesk/Geist/Instrument Serif/Plus Jakarta Sans/Manrope monoculture or an italic display serif hero (Fraunces/Playfair/Newsreader) by reflex
 - [ ] Type scale has real steps (≥1.25× between roles), and no whole sentence is set at display size
+- [ ] Copy meant to be read (paragraphs, lists, card descriptions) is at the body size, at least 16px on phones; no text under 13px on a marketing first screen
 - [ ] No heading wraps to one lone last word: `text-wrap: balance` on headings, `pretty` on body, hand breaks only between phrases
 - [ ] No gradient-clipped headlines; no single-word italic/color-dip costume unless brand specifies
 
