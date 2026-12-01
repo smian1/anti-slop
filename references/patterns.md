@@ -51,7 +51,7 @@ Cards 50 and 51 are measured. A Nov 2026 hand-labeled clarity benchmark (Zonder 
 | 30 | **Bold / emoji / title-case decoration** | Sentence case; prose over decorative bullets |
 | 31 | **Inline-header lists** — **Performance:** Performance improved… | Prose, or bold lead that adds new detail |
 | 32 | **Robotic rhythm / uniform paragraphs** | Vary length and shape |
-| 33 | **Parataxis stacks** (long prose) — Short. Short. Short. | Connect with clauses/semicolons |
+| 33 | **Parataxis stacks** (long prose) — Short. Short. Short. *Or the opposite:* long sentences strung together with *and*, few commas or semicolons, almost no parentheses, and no short sentence to break a paragraph | Connect with clauses/semicolons; split an *and*-chain where the claim changes; put asides in commas or parentheses; a short sentence only when it says something new. Measured: a 2026 newspaper corpus study (55,940 sentences, four frontier models rewriting its own articles, checked against other papers and novels) found *and* the models' most overused word and their punctuation thinner than human writing |
 | 34 | **Correlative bloat** — not only… but also, when it pads or repeats | Split or simplify; one plain correlative is fine (`false-positives.md`) |
 | 35 | **Hedged confidence / qualifier stacks** — *could potentially*, *may eventually* | Take the position or cut; modal + negation is not a stack |
 | 36 | **Filler phrases** — in order to, due to the fact that | To / because / delete |

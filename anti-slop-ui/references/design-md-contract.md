@@ -8,7 +8,7 @@ This skill is a filter. Beauty comes from project direction — usually a `DESIG
 |-------|---------|
 | **Brand / product one-liner** | Who it is for; what must never look generic |
 | **Color** | 4–6 named hex (bg, surface, text, muted, accent, status) |
-| **Type** | Family(+ies) and roles (display, body, mono) — with license/source; the smallest size allowed |
+| **Type** | Family(+ies) and roles (display, body, mono) — with license/source; the smallest size allowed; the full size and weight ladder (every size and weight the UI may use) |
 | **Radius + spacing** | Small scale (e.g. 4/8/12/16…); which controls get which radius |
 | **Elevation** | When shadow/border is allowed |
 | **Numbers** | How values are written, once for the product: thousands and decimal separators, currency symbol placement, cents treatment, true minus for negatives, when to abbreviate (1.2k) and when to show the exact count |

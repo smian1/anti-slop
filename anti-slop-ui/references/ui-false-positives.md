@@ -34,6 +34,8 @@ Strong color systems, illustration, photography, bold type, and rich but authore
 | Spec-led heading or technical labels (#74) | The page is a real spec sheet, datasheet, comparison, or docs, or buyers shop by the number (a camera's megapixels, a laptop's RAM); keep the numbers in a table or list they can compare, and keep status labels where the state is real |
 | Font from the default roster | Brand already ships that face, or DESIGN.md names a reason no other face meets |
 | Hairline border + shadow together | One floating panel (popover, menu, modal) that needs both an edge and elevation, not every card in a row |
+| Borders or dividers on many surfaces (#76) | Tables, forms, settings lists, and dense data tools where rows need a line; a hairline-minimal style DESIGN.md names (docs, data tools), with one border grey and even spacing around each rule |
+| More than six type sizes (#55) | A dense dashboard or data table that needs one more small step; a docs or editorial page with a real heading ladder. Count sizes doing different jobs, not the same job at two sizes |
 | Initials avatar | Product UI fallback for a real signed-in user or teammate who has not uploaded a photo; not a stand-in face on a marketing testimonial |
 | One word alone on a heading's last line | The break is set on purpose for weight (poster line, pull quote) with a hard break or a wrap rule on that element |
 | Hero eyebrow / kicker | Real section taxonomy or breadcrumb that adds info the H1 does not restate — not a pill costume with a fake status-dot |

@@ -14,6 +14,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Result still looks intentional and finished—not a grayscale wireframe or drained of all accent; beauty comes from tokens/brand, not from removing craft
 - [ ] Fonts from DESIGN.md / project — not unearned Inter/Roboto/Open Sans/Space Grotesk/Geist/Instrument Serif/Plus Jakarta Sans/Manrope monoculture or an italic display serif hero (Fraunces/Playfair/Newsreader) by reflex
 - [ ] Type scale has real steps (≥1.25× between roles), and no whole sentence is set at display size
+- [ ] Distinct font sizes and weights counted from computed styles on one screen: about four to six sizes and two or three weights; half-pixel neighbours (13 / 13.5) and one-off arbitrary sizes snapped to a step
 - [ ] Copy meant to be read (paragraphs, lists, card descriptions) is at the body size, at least 16px on phones; no text under 13px on a marketing first screen
 - [ ] No heading wraps to one lone last word: `text-wrap: balance` on headings, `pretty` on body, hand breaks only between phrases
 - [ ] Letter-spacing (tracked labels, tightened display) is reset to 0 on Arabic and other connected scripts and left alone on CJK; tracking breaks the joins between Arabic letters
@@ -28,6 +29,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] No meaningless side-tab stripes or 01/02/03 theater on non-sequences
 - [ ] Radius + spacing scale (not one oversized radius on every surface); concentric radii respected; spacing tight within groups and wider between them (not one gap everywhere)
 - [ ] No tinted-near-black-as-default-ink; no identical-card soft-grey shadow soup or ghost cards (hairline + wide diffuse shadow on every card); mono not used as page-wide meta costume
+- [ ] Borders and dividers only where space alone cannot separate (fields, table rows, dense lists); not a 1px stroke on most surfaces or a line between every group
 - [ ] No untouched shadcn/Tailwind starter theme (stock Card + slate/zinc `baseColor` + default `--primary`/`--radius` shipped as brand)
 - [ ] Controls use the project's existing components and variants; anything the system lacks was added to the system first, not built inline on the page
 - [ ] App screens built around the user decision, not sidebar+stats+chart+table by default
