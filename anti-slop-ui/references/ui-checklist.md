@@ -14,7 +14,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Result still looks intentional and finished—not a grayscale wireframe or drained of all accent; beauty comes from tokens/brand, not from removing craft
 - [ ] Fonts from DESIGN.md / project — not unearned Inter/Roboto/Open Sans/Space Grotesk/Geist/Instrument Serif/Plus Jakarta Sans/Manrope monoculture or an italic display serif hero (Fraunces/Playfair/Newsreader) by reflex
 - [ ] Type scale has real steps (≥1.25× between roles), and no whole sentence is set at display size
-- [ ] Distinct font sizes and weights counted from computed styles on one screen: about four to six sizes and two or three weights; half-pixel neighbours (13 / 13.5) and one-off arbitrary sizes snapped to a step
+- [ ] Distinct font sizes and weights counted from computed styles on one screen (one viewport or component group, not the whole scrolled page): about four to six sizes and two or three weights; half-pixel neighbours (13 / 13.5) and one-off arbitrary sizes snapped to a step
 - [ ] Copy meant to be read (paragraphs, lists, card descriptions) is at the body size, at least 16px on phones; no text under 13px on a marketing first screen
 - [ ] No heading wraps to one lone last word: `text-wrap: balance` on headings, `pretty` on body, hand breaks only between phrases
 - [ ] Letter-spacing (tracked labels, tightened display) is reset to 0 on Arabic and other connected scripts and left alone on CJK; tracking breaks the joins between Arabic letters
@@ -26,8 +26,9 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Hero has one dominant CTA labelled with what the click does (not "Get started" alone, not equal "Get Started" + "Learn More" twins)
 - [ ] Feature treatments reflect hierarchy (not three identical icon-tile cards by default)
 - [ ] No unearned bento-grid mosaic (mixed-size tiles only when size encodes real hierarchy)
+- [ ] Centered blocks counted from computed styles: the hero or a closing block may center; section headings, body copy, lists, and forms align to a left edge (half or more of the sections centered is #77)
 - [ ] No meaningless side-tab stripes or 01/02/03 theater on non-sequences
-- [ ] Radius + spacing scale (not one oversized radius on every surface); concentric radii respected; spacing tight within groups and wider between them (not one gap everywhere)
+- [ ] Radius + spacing scale (not one oversized radius on every surface; one or two distinct radii across the page is the tell); concentric radii respected; spacing tight within groups and wider between them (not one gap everywhere)
 - [ ] No tinted-near-black-as-default-ink; no identical-card soft-grey shadow soup or ghost cards (hairline + wide diffuse shadow on every card); mono not used as page-wide meta costume
 - [ ] Borders and dividers only where space alone cannot separate (fields, table rows, dense lists); not a 1px stroke on most surfaces or a line between every group
 - [ ] No untouched shadcn/Tailwind starter theme (stock Card + slate/zinc `baseColor` + default `--primary`/`--radius` shipped as brand)
