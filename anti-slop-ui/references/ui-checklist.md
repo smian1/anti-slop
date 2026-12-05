@@ -27,6 +27,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Feature treatments reflect hierarchy (not three identical icon-tile cards by default)
 - [ ] No unearned bento-grid mosaic (mixed-size tiles only when size encodes real hierarchy)
 - [ ] Centered blocks counted from computed styles: the hero or a closing block may center; section headings, body copy, lists, and forms align to a left edge (half or more of the sections centered is #77)
+- [ ] Section backgrounds counted top to bottom: no dark/light/dark/light run; each background change marks a change in content (#78)
 - [ ] No meaningless side-tab stripes or 01/02/03 theater on non-sequences
 - [ ] Radius + spacing scale (not one oversized radius on every surface; one or two distinct radii across the page is the tell); concentric radii respected; spacing tight within groups and wider between them (not one gap everywhere)
 - [ ] No tinted-near-black-as-default-ink; no identical-card soft-grey shadow soup or ghost cards (hairline + wide diffuse shadow on every card); mono not used as page-wide meta costume

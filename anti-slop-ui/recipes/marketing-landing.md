@@ -5,13 +5,13 @@ Sell with the product's real story. Do not paste the AI SaaS template.
 ## Defaults
 
 - **Edit** or **Draft** with DESIGN.md / brand first.
-- Sections earn their place from content. No testimonials/logos/FAQ without material.
+- Sections earn their place from content. No testimonials/logos/FAQ without material. On well-designed homepages each proof block is on a minority of pages (testimonials 20%, logo wall 17%, FAQ 16%, stats band 12%; #16).
 - One primary CTA; secondary optional. No purple CTA by default.
 - Hierarchy via type size/weight/space — not glass cards.
 
 ## Cuts that matter most here
 
-Purple/indigo/cyan–pink hero wash; mesh orbs; gradient text; Inter/Space Grotesk monoculture; untouched shadcn/Tailwind Card + slate/zinc starter theme; three identical feature cards; rainbow per-feature accents; hero-metric template; single-word headline accent; a whole sentence set at display size; eyebrow spam / hero pill chip above H1; emoji / "AI Powered" capsules; Undraw/blob art; fake logo bar; hero→3 features→FAQ→purple CTA as autopilot; cream+terracotta or acid-dark kits as defaults; em-dash / middle-dot copy chrome; bounce/pulse loops.
+Purple/indigo/cyan–pink hero wash; mesh orbs; gradient text; Inter/Space Grotesk monoculture; untouched shadcn/Tailwind Card + slate/zinc starter theme; three identical feature cards; rainbow per-feature accents; hero-metric template; single-word headline accent; a whole sentence set at display size; eyebrow spam / hero pill chip above H1; emoji / "AI Powered" capsules; Undraw/blob art; fake logo bar; hero→3 features→FAQ→purple CTA as autopilot; dark/light zebra sections (#78); cream+terracotta or acid-dark kits as defaults; em-dash / middle-dot copy chrome; bounce/pulse loops.
 
 ## Keep / prefer
 

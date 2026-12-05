@@ -38,6 +38,7 @@ Strong color systems, illustration, photography, bold type, and rich but authore
 | More than six type sizes (#55) | A dense dashboard or data table that needs one more small step; a docs or editorial page with a real heading ladder; a whole scrolled page (rendered design-led sites carry a median of 10 distinct sizes per page, p90 15, across 202 sites), so count one screen or one component group. Count sizes doing different jobs, not the same job at two sizes; across a whole page, one or two sizes is the tell |
 | Initials avatar | Product UI fallback for a real signed-in user or teammate who has not uploaded a photo; not a stand-in face on a marketing testimonial |
 | Centered sections (#77) | A single-purpose screen with one block (sign-in, 404, waitlist, order confirmation); a centered hero or closing call to action on an otherwise left-aligned page; a poster or manifesto page where DESIGN.md names centering as the layout |
+| Background switches (#78) | One dark band that stages a demo, a product shot, or the footer; a brand whose DESIGN.md sets alternating chapters for a long-form story |
 | One word alone on a heading's last line | The break is set on purpose for weight (poster line, pull quote) with a hard break or a wrap rule on that element |
 | Hero eyebrow / kicker | Real section taxonomy or breadcrumb that adds info the H1 does not restate — not a pill costume with a fake status-dot |
 
