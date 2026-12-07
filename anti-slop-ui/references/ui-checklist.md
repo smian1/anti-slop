@@ -35,6 +35,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] No untouched shadcn/Tailwind starter theme (stock Card + slate/zinc `baseColor` + default `--primary`/`--radius` shipped as brand)
 - [ ] Controls use the project's existing components and variants; anything the system lacks was added to the system first, not built inline on the page
 - [ ] Every token, component, prop, and variant name exists in the system (no `danger` where the system says `error`); an unknown-name lint reports zero (#79)
+- [ ] A one-of-several choice (view, range, sort, size, filter) is a segmented control, radios, tabs, or a select, not a row of buttons whose style flips on the chosen one; buttons stay for actions (#80)
 - [ ] App screens built around the user decision, not sidebar+stats+chart+table by default
 - [ ] Pricing follows the real offer (not three tiers + "Most Popular" capsule by default)
 - [ ] Footer built from real IA (not four equal columns + newsletter + social by reflex)

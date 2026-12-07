@@ -8,6 +8,7 @@ The diff already says what changed. The message says what it is for. A comment e
 - Subject names the specific thing changed, imperative: "return 429 on rate-limit breach", not "improve error handling".
 - Body, when needed, explains why: symptom, cause, constraint, number, issue or incident link.
 - Length matches the change. A one-line fix gets a line. A PR description opens with a few sentences of framing (goal, why now) before any detail; a reader can stop early and still be right.
+- An agent-written PR description can be accurate and still too long to read. Reviewers skip it and miss the one line that mattered, such as a "Worth noting" line at the end. Put one to three sentences on top that a person has checked: what is different after the merge, why, and what the reviewer must check or decide. Fold the agent's full write-up under `<details><summary>` named after the model, or cut it to the project's length limit (Simon Willison, "Hide your slop PR descriptions"; r/coderabbit and r/ExperiencedDevs reviewer threads, Oct 2026).
 
 ## Cuts that matter most here
 
