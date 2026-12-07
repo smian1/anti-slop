@@ -5,7 +5,7 @@ Run after Edit/Draft before returning. Answer pass/fail. Fix failures. Use this 
 ## Core
 
 1. Preserves point — no added claims, examples, stats, quotes, opinions?
-1b. Edit kept every condition, qualifier, tense, and optional/required status? *Will fix today* stays future, *may improve* does not become *improves*, *can, after approval* does not become a commitment, an unsourced figure is flagged rather than promoted to a guarantee, every *not* / *never* still sits on the claim it negated, and *about 40* stays *about 40*, not *40*. Changing or dropping a condition is a hard fail, not a style choice.
+1b. Edit kept every condition, qualifier, tense, and optional/required status? *Will fix today* stays future, *may improve* does not become *improves*, *can, after approval* does not become a commitment, an unsourced figure is flagged rather than promoted to a guarantee, every *not* / *never* still sits on the claim it negated, and *about 40* stays *about 40*, not *40*. Changing or dropping a condition is a hard fail, not a style choice. The same holds for a draft written from terms the brief fixed (a payment window, a fee, a scope, a header value): each term appears as given, with no added carve-out, cap, or lookback inside the text. A concern goes in a separate note the owner can accept or drop. Diff the operative text against the brief's terms before returning; this varies by model, so check it per model.
 2. Preserves distinctive voice (vocab, cadence, bluntness, humor, uncertainty, digressions, polish)?
 3. Leaves strong human sentences alone — no rewrite-for-consistency?
 4. Cutting proportional to actual slop — no aggressive character strip?
