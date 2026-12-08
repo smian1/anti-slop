@@ -71,6 +71,7 @@ Strong color systems, illustration, photography, bold type, and rich but authore
 | Status badge | Value genuinely varies across items or time (online/offline in a member list, sync state) and has a real source |
 | Small text (#75) | Dense data tables, IDE or pro-tool chrome, timestamps, and legal footers where the system documents a compact size (13–14px tables are common) and nobody has to read a paragraph at it |
 | "Built with" / stack mention | Developer docs, open-source README site, or a colophon the owner asked for, where the tooling is the content |
+| On-device / privacy claim ("processed in your browser", "nothing is uploaded") | The data is sensitive, the claim is true, and it changes whether someone uses the tool. Say it once where they decide (beside the upload or connect step), not in the header, every section, and the footer |
 
 ## Marketing variance
 

@@ -62,7 +62,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] No decorative status dots (glowing/pulsing dots beside headings/labels that mark nothing live); real status only
 - [ ] No always-true status badges ("Active", "Verified", "Live" that can never show another value for this viewer); every badge can flip and has a source
 - [ ] Section headings say what the reader gets, not a raw spec; no `Location · Batch · Status` or `FIG. 01` meta lines, label stacks, or fake telemetry (`LIVE`, `SYS OK`) dressing a marketing section as a technical readout; real specs sit in a table or list
-- [ ] No prompt leakage in copy (stack/editor names, "built with", the brief restated as a slogan) unless that is the page's real content
+- [ ] No prompt leakage in copy (stack/editor names, "built with", the brief restated as a slogan, a requested behaviour narrated as a note, server or database wording used as labels) unless that is the page's real content; a true privacy claim appears once, where the user decides
 - [ ] No subtitle that only restates the page/panel title; keep a subtitle only when it adds a fact (count, date range, owner, status)
 - [ ] Each fact is said once: no helper line under a card or field that restates its label, no status phrase beside a badge that says the same, no button that repeats the card's subject ("Reserve", not "Reserve this equipment"), no caption that narrates the visible control or explains how to read a chart ("Click the button below…", "This chart shows…", "Hover for details")
 - [ ] No generic Undraw/blob / Corporate Memphis illustrations standing in for product proof
