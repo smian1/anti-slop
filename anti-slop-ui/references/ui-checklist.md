@@ -10,6 +10,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Accent used at key moments only; neutrals carry area
 - [ ] Category/severity/difference encoded by order, grouping, type, or greys before hue — no rainbow chips, per-feature accent carnival, or hash-to-hue tags; charts use a controlled ramp if needed
 - [ ] Body text is near-black (or light-on-dark) — not gray-400/500 as primary copy
+- [ ] Theme follows the system by default; any toggle can return to System; no white flash on load in dark mode; native scrollbars and form controls follow the theme (`color-scheme`)
 - [ ] Greys come from one neutral ramp with named roles: picked in the inspector, text uses about three (text, quiet text, disabled or placeholder) plus one border grey, not a new grey or tint per element
 - [ ] Result still looks intentional and finished—not a grayscale wireframe or drained of all accent; beauty comes from tokens/brand, not from removing craft
 - [ ] Fonts from DESIGN.md / project — not unearned Inter/Roboto/Open Sans/Space Grotesk/Geist/Instrument Serif/Plus Jakarta Sans/Manrope monoculture or an italic display serif hero (Fraunces/Playfair/Newsreader) by reflex
@@ -49,7 +50,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 ## Material & motion
 
 - [ ] Glass / glow / soft shadow within dose caps (accents, not soup); no reflexive sticky frosted starter nav
-- [ ] Motion: ≤ one authored moment or purposeful feedback; no infinite pulse; `prefers-reduced-motion` honored
+- [ ] Motion: ≤ one authored moment or purposeful feedback; no infinite pulse; `prefers-reduced-motion` honored, including smooth scroll, scroll-driven animations, and view transitions, without a blanket `*` reset that also removes state transitions
 - [ ] No `transition-all` / `transition: all`; transitions list their properties, and a hover changes one thing
 - [ ] Essential content is visible without JavaScript: read the HTML as served, not only the rendered page (in one 104-site sample, 70% of AI-built pages were an empty shell until scripts ran, against 2% of hand-designed ones); nothing important starts at `opacity: 0` waiting for a scroll reveal
 
@@ -72,12 +73,13 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] No "Trusted by" grayscale logo strip or logo marquee without real, permitted logos
 - [ ] No AI-generated people presented as real customers, teammates, or testimonials
 - [ ] No unearned Lucide/Heroicons monoline icon-card grid as the whole feature vocabulary
-- [ ] Metrics, names, logos, feeds are real or clearly labelled placeholders; every price, hour, address, policy, and guarantee traces to the brief or is a marked slot
+- [ ] Metrics, names (including the brand and product name), logos, feeds are real or clearly labelled placeholders; every price, hour, address, policy, and guarantee traces to the brief or is a marked slot
 - [ ] No scaffold leftovers: no letter-on-gradient avatars, placeholder images or grey logo boxes, `href="#"`, default `<title>` / favicon / missing share image, or "Lorem ipsum", "Your Company", template name, or example.com in copy
 - [ ] No div fake product chrome or tilted fake-browser mockups standing in for screenshots
 - [ ] Short UI strings free of em-dash / middle-dot theater; long landing prose checked with sibling `anti-slop` if needed
 - [ ] No trailing period on buttons, tabs, menu items, or short labels (keep periods in help/error sentences)
 - [ ] Placeholders are short or an example value — not "Search anything...", "Type here...", or a restatement of the label
+- [ ] A required format or rule (`MM / YY`, password rules) sits in a persistent hint above the field, linked with `aria-describedby`, not only in the placeholder; errors show after the person edits or submits, not when they tab past an untouched field
 - [ ] Hover, focus-visible, disabled, loading, empty, error exist where interaction exists
 - [ ] Changing state moves nothing around it: a loading button keeps its label and width, a new row or message has reserved space or pushes content on purpose, an open popover keeps its size and anchor
 - [ ] Empty/error copy names cause + next action
@@ -92,9 +94,11 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 ## Render pass
 
 - [ ] Page rendered and screenshotted at desktop and mobile widths, then reviewed from the screenshots (not only from source)
+- [ ] Full-height sections opened on a phone with the browser toolbar showing: the main action is visible on load and nothing jumps on the first scroll
 - [ ] With more than one screen, distinct button and field looks counted across routes from computed styles (or component data attributes), not eyeballed; more looks than the system's variants times sizes is drift, so fold the extras back into components
 - [ ] In each sidebar, menu, toolbar, and table, leading icons share one column, labels one text line, trailing items one edge, and bar items one center line, checked on the render (guide lines or measured edges) at desktop and narrow widths with menus open; misses fixed in the container, not with one-off margins
 - [ ] Every modal, drawer, and sheet was operated by keyboard: it opens from its trigger, focus moves inside and stays there on Tab and Shift-Tab, and Escape closes it. A clean console proves nothing
+- [ ] Each animated menu, dialog, drawer, and tab was reversed halfway and toggled several times quickly: it turns around from where it is, ends in the state of the last click, and a closing overlay lets clicks through
 - [ ] Core flows clicked through end to end; no dead buttons, broken links, or success message without a real request behind it (watch the network tab when you submit)
 - [ ] Link pasted into a chat app shows a real title and share image
 - [ ] Before/after screenshots attached to What changed for Edit and Redesign
