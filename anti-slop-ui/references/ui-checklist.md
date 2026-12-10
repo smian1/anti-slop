@@ -11,6 +11,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Category/severity/difference encoded by order, grouping, type, or greys before hue — no rainbow chips, per-feature accent carnival, or hash-to-hue tags; charts use a controlled ramp if needed
 - [ ] Body text is near-black (or light-on-dark) — not gray-400/500 as primary copy
 - [ ] Theme follows the system by default; any toggle can return to System; no white flash on load in dark mode; native scrollbars and form controls follow the theme (`color-scheme`)
+- [ ] Dark is its own set of tokens, not the light theme inverted: raised surfaces a step lighter than the page, a paler lower-chroma accent, contrast checked for every pair in dark (#84)
 - [ ] Greys come from one neutral ramp with named roles: picked in the inspector, text uses about three (text, quiet text, disabled or placeholder) plus one border grey, not a new grey or tint per element
 - [ ] Result still looks intentional and finished—not a grayscale wireframe or drained of all accent; beauty comes from tokens/brand, not from removing craft
 - [ ] Fonts from DESIGN.md / project — not unearned Inter/Roboto/Open Sans/Space Grotesk/Geist/Instrument Serif/Plus Jakarta Sans/Manrope monoculture or an italic display serif hero (Fraunces/Playfair/Newsreader) by reflex

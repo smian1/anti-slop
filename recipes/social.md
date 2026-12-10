@@ -41,6 +41,11 @@ Cut these LinkedIn house-style openers and closers (FeedHive ai-slop-detector + 
 
 Already covered elsewhere in this recipe: broetry / one-line stacks (Structure), thread markers, hashtag walls.
 
+## Cold outreach
+
+- Don't open with a generated line about the recipient's public profile ("Loved your recent post on…", "Congrats on the new role"). In one sender's 1,279,153 first emails (Sales.co, Apr 2025 to Sep 2026; vendor data, own tool) an AI-written personal first line got 0.53% human replies and 0.15% positive, a plain template 1.00% and 0.56%; the template matched or beat it in each of the four months both ran at scale. Per client it split 10 to 9, so treat it as a reason to test, not a law.
+- Put the specifics where they carry weight: who you are, why this person, the concrete offer, one clear ask. Name something about them only when it is the reason you are writing.
+
 ## Silent self-check
 
 Banned words? Same-length streak? Parataxis stack? Threes? Hedging? Extra em dashes? Fabricated specifics? Could any AI have written this for any person? → add something real or cut.
