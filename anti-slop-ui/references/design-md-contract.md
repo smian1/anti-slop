@@ -50,9 +50,13 @@ When the owner has taste but no file:
 1. Collect 3–5 screenshots of sites they like. Describe what each does well (layout, type, color, spacing). Edit nothing yet.
 2. Let the owner pick the parts they want. Wait for the answer.
 3. Write DESIGN.md with real values (sizes, weights, hex, spacing, radius). Mark anything read off a screenshot as an estimate. One screen at most.
-4. Wire it in: import or reference it from `AGENTS.md` / `CLAUDE.md` ("Read DESIGN.md before any UI work") so every session loads it. If you use Google's DESIGN.md format, check it with `npx @google/design.md lint DESIGN.md`.
+4. Wire it in with an import, not a sentence: in Claude Code an `@DESIGN.md` line in `CLAUDE.md` loads the file into context with it, while "Read DESIGN.md before any UI work" leaves opening it to the agent. Put the import in the file that actually loads: with both `CLAUDE.md` and `AGENTS.md` in the project, Claude Code reads only `CLAUDE.md` by default, so a pointer that lives only in `AGENTS.md` goes unread there. Write the import as plain text; inside backticks or a code block it is skipped. If you use Google's DESIGN.md format, check it with `npx @google/design.md lint DESIGN.md`.
 
 Borrow the references' decisions, not their brand. No clones.
+
+## Research the agent designs from
+
+Hand the agent findings with a recommendation each, not the raw feedback. In one test (2 tasks, 8 designs per condition, same prompt and design file, blind scorecard), designs built from a researcher's findings and recommendations met 77.9% of criteria against 69.5% from about 100 raw user comments. A need a few comments raised (whether a cancelled flight costs loyalty miles) was in every design built from findings and in none built from the comments. Write each finding as the problem, how many people hit it, and what to build.
 
 ## When DESIGN.md is missing
 
