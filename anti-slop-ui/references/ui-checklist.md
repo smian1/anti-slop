@@ -53,6 +53,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Glass / glow / soft shadow within dose caps (accents, not soup); no reflexive sticky frosted starter nav
 - [ ] Motion: ≤ one authored moment or purposeful feedback; no infinite pulse; `prefers-reduced-motion` honored, including smooth scroll, scroll-driven animations, and view transitions, without a blanket `*` reset that also removes state transitions
 - [ ] No `transition-all` / `transition: all`; transitions list their properties, and a hover changes one thing
+- [ ] Hover, focus, and selected states move nothing around the control: no font-weight, border-width, padding, or margin change that shifts neighbours (hover and tab along a nav row to check)
 - [ ] Essential content is visible without JavaScript: read the HTML as served, not only the rendered page (in one 104-site sample, 70% of AI-built pages were an empty shell until scripts ran, against 2% of hand-designed ones); nothing important starts at `opacity: 0` waiting for a scroll reveal
 
 ## Honesty & states

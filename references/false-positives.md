@@ -24,6 +24,7 @@ A false positive that flattens a good sentence is worse than one surviving tell.
 - *Honestly* / *look* mid-sentence — ordinary speech; theatrical standalone openers are the tell.
 - Useful limits, legal/safety notices, real corrections, named FAQ answers.
 - Real design alternatives the reader may choose — cut only fake alternatives set up to dismiss.
+- A general phrase like *researchers have found* or *it is widely held* in a lead or topic sentence when the next sentences name the source. Wikipedia's weasel-words guideline makes the same exception; flag #5 only when no attribution follows.
 - Unsourced claims — common on the web; not proof of AI.
 - Clean formatting from templates/CMSes.
 - Quoted / titled / exemplified phrases being discussed, not used.
