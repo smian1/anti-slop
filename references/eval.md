@@ -22,7 +22,7 @@ Run after Edit/Draft before returning. Answer pass/fail. Fix failures. Use this 
 11. Banned words / empty phrases / chatbot residue removed (unless quoted)?
 12. Empty adverbs cut; voice-bearing (*actually*, *honestly*, *I think*) kept?
 13. Binary contrasts, negative listings, rhetorical setups, throat-clearing gone?
-14. Faux-insight, colon drama, -ing puffery, fake-strong verbs, synonym cycling, fragment stacks, robotic rhythm fixed?
+14. Faux-insight, colon drama, -ing puffery and *, which means* tails, fake-strong verbs, synonym cycling, fragment stacks, robotic rhythm fixed?
 14b. Arrows standing in for verbs inside sentences (#52) rewritten with the verb; menu paths, tables, and code arrows left alone?
 15. Weasel attribution → named source or flagged for user?
 15b. Vague association (*associated with* / *in connection with*) → concrete relationship, or keep when the source itself is vague?
@@ -37,7 +37,7 @@ Run after Edit/Draft before returning. Answer pass/fail. Fix failures. Use this 
 
 21. **Edit:** full draft + short **What changed** with pattern categories?
 22. **Detect:** each finding = pattern name + quoted line + short fix; no rewrite/score/authorship claim?
-23. **Evidence-bound:** no invented owners/metrics/workflows/promises; brief not reprinted?
+23. **Evidence-bound:** no invented owners/metrics/workflows/promises; brief not reprinted; no invented person named from the stock pool (#54)?
 24. **File:** code/YAML/data/links untouched?
 24a. **Docs / README:** describes the thing as it is now; no earlier versions, dropped approaches, or *now correctly* (#53)?
 24b. **Draft (first-person / social):** asked for the writer's own material instead of relying on cuts alone; gaps left as labelled slots, no invented anecdotes?
