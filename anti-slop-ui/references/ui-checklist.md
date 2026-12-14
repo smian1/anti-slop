@@ -81,6 +81,8 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Short UI strings free of em-dash / middle-dot theater; long landing prose checked with sibling `anti-slop` if needed
 - [ ] No trailing period on buttons, tabs, menu items, or short labels (keep periods in help/error sentences)
 - [ ] Placeholders are short or an example value — not "Search anything...", "Type here...", or a restatement of the label
+- [ ] Buttons that delete, pay, send, or change access say what they do (`Delete 3 files`, not `OK` / `Submit` / `Yes` / `Confirm`); a confirmation button repeats the action in its question
+- [ ] Each object and action has one name across screens (no `Delete` / `Remove` / `Trash` for the same operation); synonyms searched in the UI strings before release
 - [ ] A required format or rule (`MM / YY`, password rules) sits in a persistent hint above the field, linked with `aria-describedby`, not only in the placeholder; errors show after the person edits or submits, not when they tab past an untouched field
 - [ ] Hover, focus-visible, disabled, loading, empty, error exist where interaction exists
 - [ ] Changing state moves nothing around it: a loading button keeps its label and width, a new row or message has reserved space or pushes content on purpose, an open popover keeps its size and anchor
