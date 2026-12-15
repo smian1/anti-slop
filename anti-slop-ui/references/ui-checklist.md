@@ -32,6 +32,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Section backgrounds counted top to bottom: no dark/light/dark/light run; each background change marks a change in content (#78)
 - [ ] No meaningless side-tab stripes or 01/02/03 theater on non-sequences
 - [ ] Radius + spacing scale (not one oversized radius on every surface; one or two distinct radii across the page is the tell); concentric radii respected; spacing tight within groups and wider between them (not one gap everywhere)
+- [ ] Spacing tallied by relationship across screens: each relationship (icon to label, siblings, groups, sections) and each container type gets one step; the same relationship on two different steps is #88
 - [ ] No tinted-near-black-as-default-ink; no identical-card soft-grey shadow soup or ghost cards (hairline + wide diffuse shadow on every card); mono not used as page-wide meta costume
 - [ ] Borders and dividers only where space alone cannot separate (fields, table rows, dense lists); not a 1px stroke on most surfaces or a line between every group
 - [ ] No untouched shadcn/Tailwind starter theme (stock Card + slate/zinc `baseColor` + default `--primary`/`--radius` shipped as brand)
@@ -101,6 +102,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Full-height sections opened on a phone with the browser toolbar showing: the main action is visible on load and nothing jumps on the first scroll
 - [ ] With more than one screen, distinct button and field looks counted across routes from computed styles (or component data attributes), not eyeballed; more looks than the system's variants times sizes is drift, so fold the extras back into components
 - [ ] In each sidebar, menu, toolbar, and table, leading icons share one column, labels one text line, trailing items one edge, and bar items one center line, checked on the render (guide lines or measured edges) at desktop and narrow widths with menus open; misses fixed in the container, not with one-off margins
+- [ ] Every button and link with visible text has an accessible name that contains those words (axe `label-content-name-mismatch`, or say "click" plus each label with voice control on); `aria-label` only on icon-only controls (#89)
 - [ ] Every modal, drawer, and sheet was operated by keyboard: it opens from its trigger, focus moves inside and stays there on Tab and Shift-Tab, and Escape closes it. A clean console proves nothing
 - [ ] Each animated menu, dialog, drawer, and tab was reversed halfway and toggled several times quickly: it turns around from where it is, ends in the state of the last click, and a closing overlay lets clicks through
 - [ ] Core flows clicked through end to end; no dead buttons, broken links, or success message without a real request behind it (watch the network tab when you submit)

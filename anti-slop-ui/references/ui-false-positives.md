@@ -28,6 +28,7 @@ Strong color systems, illustration, photography, bold type, and rich but authore
 | Long field placeholder | It is a concrete example value (`name@company.com`, `Acme Corp`), not filler that restates the label |
 | Short generic button label (#86) | `OK` on an alert that only informs; `Save`, `Cancel`, `Close`; `Continue` or `Next` on a step that commits nothing, when a later review step carries the real action label |
 | Two verbs for similar actions (#87) | They mean different consequences on purpose (*Delete* destroys, *Remove* detaches, *Archive* hides and can be undone) and each is used the same way everywhere |
+| `aria-label` on a control (#89) | The control is icon-only; or the name starts with the visible words and adds context after them ("Delete, Q3 report" on a `Delete` button in a table row) |
 | Single-word italic or color in a headline | Editorial/fashion brief explicitly asks for that register |
 | Background grid / blueprint / stripes | Brand or product category (CAD, engineering, map) specifies technical grid texture; stripes that mark a real disabled, hazard, or in-progress state and carry a text label |
 | "Trusted by" logo row | Logos are real customers with permission, full opacity, not a faded marquee costume |
