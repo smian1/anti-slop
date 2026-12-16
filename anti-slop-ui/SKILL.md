@@ -44,7 +44,7 @@ Always-on only for design-dedicated agents. Coding agents: on-demand for UI task
 7. **Cream, acid-dark, *and* broadsheet kits are tells** — Unearned cream + serif + terracotta; near-black + acid-green/vermilion; or hairline-rule broadsheet (zero radius, dense newspaper columns). Rank with purple SaaS. Brand / brief override only.
 8. **Motion restraint** — One authored moment beats bounce/elastic/infinite pulse. Transitions name their properties (no `transition-all`). Essential content never waits at `opacity: 0` for a scroll reveal. Every open/close animation can be reversed halfway. Honor `prefers-reduced-motion` by removing movement, not state transitions.
 9. **Radius, type, and spacing scale** — No oversized uniform radius on every surface (`rounded-2xl` everywhere). Parent and padded child do not share the same radius. Type steps are real (no flat 14–18px page; no whole sentence at display size), and headings carry no lone last word (`text-wrap: balance`). Spacing is tight within groups and wider between them, not one gap everywhere, and each relationship gets one step, not any step on the scale (#88).
-10. **Full interaction states** — Hover, focus, disabled, loading, empty, error. Real SVG icons or none.
+10. **Full interaction states** — Hover, focus, disabled, loading, empty, error. No action that exists only on hover; touch and keyboard users reach it too (#90). Real SVG icons or none.
 
 ## Edit triage
 
