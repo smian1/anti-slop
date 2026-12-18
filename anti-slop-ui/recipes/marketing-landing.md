@@ -24,7 +24,7 @@ Purple/indigo/cyan–pink hero wash; mesh orbs; gradient text; Inter/Space Grote
 
 ## Don't
 
-- Invent social proof, metrics, or Jane Doe quotes
+- Invent social proof, metrics, or Jane Doe quotes — realistic mock data is for product previews/dashboards only; keep empty proof slots visibly marked or remove them even if asked for "something believable for now"
 - Replace purple slop with beige-serif slop
 - Force bento/pricing-three-up when the offer is not that shape
 - Always-on sparkle badges ("AI Powered") or stock illustration packs with no product link

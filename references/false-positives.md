@@ -58,7 +58,7 @@ If it survives all five, leave it.
 
 ## Over-edit failure
 
-Already-strong human text often wants a light edit or **leave alone**. Changing more than ~1/5 of a control sample without clear reason is a warning. Do not replace AI slop with a new formula (clipped aphorisms, tidy triads, consultant voice).
+Already-strong human text often wants a light edit or **leave alone**. Changing more than ~1/5 of a control sample without clear reason is a warning. Do not replace AI slop with a new formula (clipped aphorisms, tidy triads, consultant voice). If a finished draft already reads clean, return it verbatim; on a targeted edit, touch only the requested span. In one before/after audit (mblode/agent-skills Ghostwriter, Dec 2026), routing by job first with that rule and cutting the prompt in half (1,708 → 839 words) raised finished drafts preserved from 23/36 to 33/36 and eval assertions from 79/95 to 85/95.
 
 In one test of seven humanizer skills on 50 pre-LLM human passages (Weinmeister, Nov 2026), the zero-tolerance rule sets edited up to 95% of sentences in already-concise text, and the three heaviest added 2 to 3 times as many new tells as a plain cleanup prompt. The typical damage is a passive turned active with an invented subject: *these were composed in the 19th century* became *composers wrote these*, *squash and beans are grown* became *growers plant*. If the source names no actor, keep the passive.
 

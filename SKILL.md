@@ -45,7 +45,7 @@ Always-on only for dedicated writing agents. Coding agents: on-demand Edit/Detec
 1. Read whole draft. Note voice: bluntness, humor, cadence, polish.
 2. Collect candidates against `references/patterns.md` and `references/banned-words.md`. Do not edit yet.
 3. For each: slop or voice? False positive that flattens > surviving tell. When unsure, leave it.
-4. Surgical phrasing only. Facts, numbers, structure untouched unless asked.
+4. Surgical phrasing only. Facts, numbers, structure untouched unless asked. If a finished draft already reads clean, return it verbatim; if the user asked for a targeted edit, touch only the requested span.
 5. Self-check against `references/eval.md`. Output draft + **What changed** (pattern category per change).
 
 ## Draft notes
