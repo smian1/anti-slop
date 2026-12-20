@@ -47,6 +47,8 @@ Run after Edit/Draft before returning. Answer pass/fail. Fix failures. Use this 
 25. Avoids robotic symmetry and stacked punchy fragments?
 26. Would the writer recognize this as their voice?
 27. Would it sound natural read to a sharp colleague?
+28. **Paragraph rollback check (Edit):** does every edited paragraph clearly beat the original in readability and fidelity? If an edit only made a paragraph shorter, choppier, or artificially colloquial without removing a real tell, restore the original paragraph.
+29. **Skill/prompt tuning (when evaluating rules):** keep a bare no-skill run on the same drafts in the comparison — a rule set, voice file, or extra self-edit pass that does not beat the bare model is making the prose worse.
 
 ## Optional publish density questions (soft gate)
 

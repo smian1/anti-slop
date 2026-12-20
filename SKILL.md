@@ -46,7 +46,8 @@ Always-on only for dedicated writing agents. Coding agents: on-demand Edit/Detec
 2. Collect candidates against `references/patterns.md` and `references/banned-words.md`. Do not edit yet.
 3. For each: slop or voice? False positive that flattens > surviving tell. When unsure, leave it.
 4. Surgical phrasing only. Facts, numbers, structure untouched unless asked. If a finished draft already reads clean, return it verbatim; if the user asked for a targeted edit, touch only the requested span.
-5. Self-check against `references/eval.md`. Output draft + **What changed** (pattern category per change).
+5. Paragraph rollback gate: compare each edited paragraph against the original. If an edit made it choppier, more synthetic, or dropped a fact or voice cue, roll that paragraph back to the original. Stop after one gated pass — do not run un-gated multi-round self-reflection ("edit again to sound more human") or forced colloquial persona rewrites.
+6. Self-check against `references/eval.md`. Output draft + **What changed** (pattern category per change).
 
 ## Draft notes
 
