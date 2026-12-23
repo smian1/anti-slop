@@ -107,6 +107,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Every modal, drawer, and sheet was operated by keyboard: it opens from its trigger, focus moves inside and stays there on Tab and Shift-Tab, and Escape closes it. A clean console proves nothing
 - [ ] Each animated menu, dialog, drawer, and tab was reversed halfway and toggled several times quickly: it turns around from where it is, ends in the state of the last click, and a closing overlay lets clicks through
 - [ ] Core flows clicked through end to end; no dead buttons, broken links, or success message without a real request behind it (watch the network tab when you submit)
+- [ ] Data screens and dashboards verified against source values: one raw row's unit scale checked (e.g. cents vs dollars), headline totals sum the full dataset rather than only rendered/top-N rows, missing/null fields stay blank instead of showing a fabricated default, and every filter, date range, and unit/currency toggle actually recomputes KPIs, charts, and exports (#91)
 - [ ] Link pasted into a chat app shows a real title and share image
 - [ ] Before/after screenshots attached to What changed for Edit and Redesign
 

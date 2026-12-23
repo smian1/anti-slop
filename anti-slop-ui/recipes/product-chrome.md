@@ -24,6 +24,7 @@ Default sidebar + 4 equal stat cards + chart + table before the job is clear; fa
 ## Don't
 
 - Fabricate activity, avatars, or "+12% WoW" without a series, or ship the starter's fixed card captions ("Trending up this month", "Strong user retention", "Acquisition needs attention") that no data computes; compute them from the series or delete them
+- Ship a clean-looking dashboard without checking the math (#91): verify one raw row's unit scale, confirm headline totals sum the full source (not just rendered/top-N rows), keep nulls blank instead of filling defaults, and toggle every filter and currency/unit switch to confirm numbers and exports actually recompute
 - Chart without a question in the title, or with values only in a hover tooltip
 - 3D, glow, or gradient fill on data marks; serif or proportional numerals in stat columns
 - Put a promo, upsell, rating prompt, or AI panel between the person and the task they opened; offer it after the task or beside it (ads and popups mid-task were 9 to 12% of low-rated app reviews in the same sample)
