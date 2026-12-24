@@ -36,7 +36,6 @@ Phrase frames a 2026 Graphite study measured far above human rates. Treat each a
 - **"adds another layer"** (Opus 5.5, 27×): cut; state the new fact.
 - **"what comes next"** (Opus 5.5, 24×): cut the opener; give the next step or date.
 - **dependable, incredibly** (Opus 5.5, Gemini): cut, or replace with the measured fact.
-- **GPT-6 Astra era cluster** (mid-2026+, Wikipedia:Signs_of_AI_writing): *challenge, clearer, echoed, practical, prioritize, quietly, steady, universally* — cut when they stack as posture fillers in short uniform sentences; keep when they carry a measured fact. Siblings already covered: dependable, foster, leverage, multifaceted, "matters" frames.
 
 Matched-rewrite count (Weinmeister, Google Cloud, Nov 2026: 150 rewrites by three 2026 models vs the 50 human passages they came from): *essential* 8.3× and *specifically* 5.4× the human rate; *vital*, *alongside*, and *furthermore* never appeared in the human passages; *delve* and *tapestry* were near zero (0.04 and 0.02 per 1,000 words). A list of 2023 meme words misses most current text. Abstract counts agree: in a re-run of Kobak et al.'s excess-vocabulary method on 18M PubMed abstracts (CantDetect, Dec 2026), *delves* fell from 28.7 times its pre-ChatGPT trend in 2024 to 2.7 times in 2026 and *realm* and *commendable* returned to trend, while *underscoring* rose from 7.4 to 16.9 times; Geng & Trotta (ACL Findings 2025) saw the same *delve* fall in 1.3M arXiv abstracts while *significant* kept rising.
 
