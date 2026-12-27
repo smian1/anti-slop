@@ -85,6 +85,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Buttons that delete, pay, send, or change access say what they do (`Delete 3 files`, not `OK` / `Submit` / `Yes` / `Confirm`); a confirmation button repeats the action in its question
 - [ ] Each object and action has one name across screens (no `Delete` / `Remove` / `Trash` for the same operation); synonyms searched in the UI strings before release
 - [ ] A required format or rule (`MM / YY`, password rules) sits in a persistent hint above the field, linked with `aria-describedby`, not only in the placeholder; errors show after the person edits or submits, not when they tab past an untouched field
+- [ ] Each field sets the `type`, `inputmode`, and `autocomplete` its value needs (email, tel, one-time code, postal code, amount) so a phone opens the right keyboard and autofill can fill it
 - [ ] Hover, focus-visible, disabled, loading, empty, error exist where interaction exists
 - [ ] Changing state moves nothing around it: a loading button keeps its label and width, a new row or message has reserved space or pushes content on purpose, an open popover keeps its size and anchor
 - [ ] Empty/error copy names cause + next action
@@ -104,6 +105,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] In each sidebar, menu, toolbar, and table, leading icons share one column, labels one text line, trailing items one edge, and bar items one center line, checked on the render (guide lines or measured edges) at desktop and narrow widths with menus open; misses fixed in the container, not with one-off margins
 - [ ] Every button and link with visible text has an accessible name that contains those words (axe `label-content-name-mismatch`, or say "click" plus each label with voice control on); `aria-label` only on icon-only controls (#89)
 - [ ] At phone width, touch only, every row, card, and message action can be found and used without hovering, and each control revealed on hover also appears on keyboard focus (#90)
+- [ ] Pinch zoom works on a phone: no `user-scalable=no` or `maximum-scale` cap in the viewport meta, no page-wide `touch-action: none`; form fields are 16px or larger instead (#92)
 - [ ] Every modal, drawer, and sheet was operated by keyboard: it opens from its trigger, focus moves inside and stays there on Tab and Shift-Tab, and Escape closes it. A clean console proves nothing
 - [ ] Each animated menu, dialog, drawer, and tab was reversed halfway and toggled several times quickly: it turns around from where it is, ends in the state of the last click, and a closing overlay lets clicks through
 - [ ] Core flows clicked through end to end; no dead buttons, broken links, or success message without a real request behind it (watch the network tab when you submit)

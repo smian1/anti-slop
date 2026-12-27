@@ -48,6 +48,7 @@ Strong color systems, illustration, photography, bold type, and rich but authore
 | One word alone on a heading's last line | The break is set on purpose for weight (poster line, pull quote) with a hard break or a wrap rule on that element |
 | Keyframe animation (#81) | Motion nobody reverses: a spinner, a marquee, a loading shimmer, a one-time entrance |
 | `100vh` (#82) | A fallback line before an `svh` / `dvh` rule, or a surface that never runs in a mobile browser (kiosk, desktop app window) |
+| Zoom lock (#92) | `touch-action` on the one element that owns its gestures (a map, a canvas, a signature pad, a drag handle), or a full-screen game or kiosk that handles every gesture itself |
 | Hero eyebrow / kicker | Real section taxonomy or breadcrumb that adds info the H1 does not restate — not a pill costume with a fake status-dot |
 
 **Rule:** If DESIGN.md, brand guidelines, or shipped production CSS already commits to the look, it is authored — not a default. Cite the source in What changed / Detect notes.
