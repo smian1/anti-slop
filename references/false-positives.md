@@ -1,6 +1,6 @@
 # False positives and keep-list
 
-A false positive that flattens a good sentence is worse than one surviving tell. Flag **clusters**, not isolated tells. One measured run of a deterministic detector over 376 human documents found 27% tripped at least one finding and 1.3% tripped more than six (avoid-ai-writing gate calibration, 2026-10-15).
+A false positive that flattens a good sentence is worse than one surviving tell. Flag **clusters**, not isolated tells. One measured run of a deterministic detector over 376 human documents found 27% tripped at least one finding and 1.3% tripped more than six (avoid-ai-writing gate calibration, 2026-10-15). Judge a cluster within a passage or relative to length: a long human text collects different patterns by chance. In one detector test on 100 human-written textbook chapters of about 5,000 words, weighting pattern hits by document length cut false flags from 29 to 1; the same change missed some machine-written chapters (94 of 94 flagged before, 84 after), so still fix patterns that recur within a passage.
 
 ## What not to flag alone
 

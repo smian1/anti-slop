@@ -89,6 +89,9 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] Hover, focus-visible, disabled, loading, empty, error exist where interaction exists
 - [ ] Changing state moves nothing around it: a loading button keeps its label and width, a new row or message has reserved space or pushes content on purpose, an open popover keeps its size and anchor
 - [ ] Empty/error copy names cause + next action
+- [ ] An empty state means the load succeeded and found nothing. Block the list's request and confirm the screen shows an error with a retry, or the permission problem, not "No orders yet"
+- [ ] When two choices load data quickly in succession (change a filter, size, or tab twice), a late response to the first does not replace the result of the second
+- [ ] On the web, shareable tabs, filters, and sort order live in the URL: reloading keeps them, and going back from a detail screen restores the list's filters, sort, and scroll position
 - [ ] Product screens: the slow load and the permission-denied state (can't view vs can't edit, with the reason) were opened, not only the demo path
 
 ## Distinctness
@@ -106,9 +109,10 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] In each sidebar, menu, toolbar, and table, leading icons share one column, labels one text line, trailing items one edge, and bar items one center line, checked on the render (guide lines or measured edges) at desktop and narrow widths with menus open; misses fixed in the container, not with one-off margins
 - [ ] Every button and link with visible text has an accessible name that contains those words (axe `label-content-name-mismatch`, or say "click" plus each label with voice control on); `aria-label` only on icon-only controls (#89)
 - [ ] At phone width, touch only, every row, card, and message action can be found and used without hovering, and each control revealed on hover also appears on keyboard focus (#90)
+- [ ] Every clickable target is at least 24×24 CSS px, or a smaller one has room for a 24px circle around its center that meets no other target (WCAG 2.5.8); links within a sentence are exempt. Aim for 44×44 on touch: enlarge the hit area, not necessarily the visible control
 - [ ] Pinch zoom works on a phone: no `user-scalable=no` or `maximum-scale` cap in the viewport meta, no page-wide `touch-action: none`; form fields are 16px or larger instead (#92)
 - [ ] At the narrowest phone width (320 CSS px, WCAG 1.4.10), the page has no sideways scroll: find the element wider than the screen (a table, a code block, an image, or a long email, URL, or filename in a flex row that squeezes its button flat) and contain it (`max-width: 100%`, a scroll container for the table, `min-width: 0` plus `overflow-wrap: anywhere` on the text slot, `flex-shrink: 0` on its icon or button); test with real long strings, not short mock labels
-- [ ] Every modal, drawer, and sheet was operated by keyboard: it opens from its trigger, focus moves inside and stays there on Tab and Shift-Tab, and Escape closes it. A clean console proves nothing
+- [ ] Every modal, drawer, and sheet was operated by keyboard: it opens from its trigger, focus moves inside and stays there on Tab and Shift-Tab, and Escape closes it, returning focus to the control that opened it (or to the next sensible place if that control is gone). A clean console proves nothing
 - [ ] Each animated menu, dialog, drawer, and tab was reversed halfway and toggled several times quickly: it turns around from where it is, ends in the state of the last click, and a closing overlay lets clicks through
 - [ ] Core flows clicked through end to end; no dead buttons, broken links, or success message without a real request behind it (watch the network tab when you submit)
 - [ ] Data screens and dashboards verified against source values: one raw row's unit scale checked (e.g. cents vs dollars), headline totals sum the full dataset rather than only rendered/top-N rows, missing/null fields stay blank instead of showing a fabricated default, and every filter, date range, and unit/currency toggle actually recomputes KPIs, charts, and exports (#91)
