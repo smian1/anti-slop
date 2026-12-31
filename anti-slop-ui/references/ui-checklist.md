@@ -92,12 +92,14 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] An empty state means the load succeeded and found nothing. Block the list's request and confirm the screen shows an error with a retry, or the permission problem, not "No orders yet"
 - [ ] When two choices load data quickly in succession (change a filter, size, or tab twice), a late response to the first does not replace the result of the second
 - [ ] On the web, shareable tabs, filters, and sort order live in the URL: reloading keeps them, and going back from a detail screen restores the list's filters, sort, and scroll position
+- [ ] Bulk selection says how many items it covers and whether that is this page or every result ("20 on this page selected"); selecting every matching result ("Select all 126 results") is a separate, explicit choice
 - [ ] Product screens: the slow load and the permission-denied state (can't view vs can't edit, with the reason) were opened, not only the demo path
 
 ## Distinctness
 
 - [ ] Plan was checked against what a similar brief would get by default, and matching parts were revised (noted in What changed)
 - [ ] With a sibling product's name and logo swapped in, the page no longer fits unchanged
+- [ ] A distinctive page is also clear: a stranger can tell from the first screen what the product or screen is and what to do next; any bold visual choice helps explain the product rather than hiding it
 - [ ] After a change to DESIGN.md, lint rules, or the skill, several briefs (or one open prompt rerun many times) were compared side by side, and no layout, font, or palette repeats across them, including a face that replaced a banned one. A near-zero tell scan does not prove this: a plain template (centered hero, one sans, one blue button, three placeholder cards) scores near zero and is still one template
 - [ ] Draft or redesign returned with the taste and design calls the brief left open, each with the choice made and the alternatives considered; none was settled silently
 
