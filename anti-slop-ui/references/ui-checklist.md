@@ -83,6 +83,7 @@ A model's own "is this slop?" verdict on its page is not a pass. In one 10-edit 
 - [ ] No trailing period on buttons, tabs, menu items, or short labels (keep periods in help/error sentences)
 - [ ] Placeholders are short or an example value — not "Search anything...", "Type here...", or a restatement of the label
 - [ ] Buttons that delete, pay, send, or change access say what they do (`Delete 3 files`, not `OK` / `Submit` / `Yes` / `Confirm`); a confirmation button repeats the action in its question
+- [ ] Shortened confirmations and status messages still state the known facts that change the decision: how long an Undo lasts, access limits that remain ("Only admins control billing"), and whether the change can be reversed. A status message names the state actually reached (pending, sent, delivered); add no consequence the product does not have
 - [ ] Each object and action has one name across screens (no `Delete` / `Remove` / `Trash` for the same operation); synonyms searched in the UI strings before release
 - [ ] A required format or rule (`MM / YY`, password rules) sits in a persistent hint above the field, linked with `aria-describedby`, not only in the placeholder; errors show after the person edits or submits, not when they tab past an untouched field
 - [ ] Each field sets the `type`, `inputmode`, and `autocomplete` its value needs (email, tel, one-time code, postal code, amount) so a phone opens the right keyboard and autofill can fill it
